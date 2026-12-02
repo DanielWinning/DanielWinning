@@ -8,5 +8,11 @@
       ".cache",
       "out"
     ]
+  },
+  "tasks": {
+    "taskPrefix": "TASK"
+  },
+  "router": {
+    "toolPermissionMode": "always-ask"
   }
 }

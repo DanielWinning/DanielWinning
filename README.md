@@ -22,7 +22,7 @@
 <p align="center">
   <a href="https://skillicons.dev">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=laravel%2Csymfony%2Cdotnet%2Creact%2Cvue%2Cnodejs%2Csass%2Cless%2Ctailwind%2Cvite%2Cwebpack&perline=4&theme=dark">
+      <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=laravel%2Csymfony%2Cdotnet%2Creact%2Cvue%2Cnodejs%2Csass%2Cless%2Ctailwind%2Cvite%2Cwebpack%2Cwordpress&perline=4&theme=dark">
       <img src="https://skillicons.dev/icons?i=laravel,symfony,dotnet,react,vue,nodejs&perline=4&theme=light" alt="Frameworks">
     </picture>
   </a>

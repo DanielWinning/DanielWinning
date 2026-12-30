@@ -11,7 +11,7 @@
 <p align="center">
   <a href="https://skillicons.dev">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=php%2Cts%2Ccs%2Cjs%2Cpython%2Cgo%2Chtml%2Ccss&perline=6&theme=dark">
+      <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=php%2Cts%2Ccs%2Cjs%2Cpython%2Cgo%2Chtml%2Ccss%2Cmysql%2Cpostgres&perline=6&theme=dark">
       <img src="https://skillicons.dev/icons?i=php,ts,cs,js,html,css&perline=4&theme=light" alt="Languages">
     </picture>
   </a>
@@ -33,7 +33,7 @@
 <p align="center">
   <a href="https://skillicons.dev">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=mysql%2Cpostgres%2Credis%2Cdocker%2Ccloudflare%2Cgithubactions%2Cgit%2Cgithub%2Clinux%2Capple%2Caws%2Cphpstorm%2Crider%2Cvscode%2Cbitbucket%2Cjenkins%2Cnpm%2Cunity&perline=6&theme=dark">
+      <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=redis%2Cdocker%2Ccloudflare%2Cgithubactions%2Cgit%2Cgithub%2Clinux%2Capple%2Caws%2Cphpstorm%2Crider%2Cvscode%2Cbitbucket%2Cjenkins%2Cnpm%2Cunity%2Cblender%2Cidea&perline=6&theme=dark">
       <img src="https://skillicons.dev/icons?i=linux,aws,redis&perline=5&theme=light" alt="Infrastructure">
     </picture>
   </a>

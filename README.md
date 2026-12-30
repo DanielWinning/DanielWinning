@@ -17,7 +17,7 @@
   </a>
 </p>
 
-<h3 align="center">Frameworks & Tools</h3>
+<h3 align="center">Frameworks & Libraries</h3>
 
 <p align="center">
   <a href="https://skillicons.dev">
@@ -28,7 +28,7 @@
   </a>
 </p>
 
-<h3 align="center">Infrastructure & Development Tools</h3>
+<h3 align="center">Infrastructure & Dev Tools</h3>
 
 <p align="center">
   <a href="https://skillicons.dev">
